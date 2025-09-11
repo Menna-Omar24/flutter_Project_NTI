@@ -1,0 +1,30 @@
+abstract class AppAssetSvg {
+  static const String _baseUrl = "assets/svg/";
+  static const String logoSplash = "${_baseUrl}logo_splash.svg";
+  static const String onBoardingIcon1 = "${_baseUrl}on_boarding1.svg";
+  static const String onBoardingIcon2 = "${_baseUrl}on_boarding2.svg";
+  static const String onBoardingIcon3 = "${_baseUrl}on_boarding3.svg";
+  static const String arrowRight = "${_baseUrl}arrow_right.svg";
+  static const String arrowLeft = "${_baseUrl}arrow_left.svg";
+  static const String logo = "${_baseUrl}logo.svg";
+  static const String menuIcon = "${_baseUrl}menu.svg";
+  static const String homeIcon = "${_baseUrl}home.svg";
+  static const String sliderBg = "${_baseUrl}slider_bg.svg";
+  static const String profileIcon = "${_baseUrl}personal_white.svg";
+  static const String personal = "${_baseUrl}personal.svg";
+  static const String shoppingIcon = "${_baseUrl}shopping.svg";
+  static const String love = "${_baseUrl}love.svg";
+  static const String star = "${_baseUrl}star.svg";
+  static const String addToCard = "${_baseUrl}cart.svg";
+  static const String myprofileicon = "${_baseUrl}my_profile.svg";
+  static const String orders = "${_baseUrl}orders.svg";
+  static const String myFavorites = "${_baseUrl}my_favorites.svg";
+  static const String settings = "${_baseUrl}settings.svg";
+  static const String logouticon = "${_baseUrl}logout.svg";
+  static const String camera = "${_baseUrl}camera.svg";
+  static const String myProfile = "${_baseUrl}my_profile.svg";
+  static const String deleteicon = "${_baseUrl}delete.svg";
+  static const String noDataInMyOrder = "${_baseUrl}don't_have_any_order.svg";
+  static const String ordercancel = "${_baseUrl}cancel_order.svg";
+  static const String ordercomplete = "${_baseUrl}order_complete.svg";
+}
